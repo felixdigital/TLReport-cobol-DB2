@@ -1,4 +1,4 @@
-#ETLReport-cobol-DB2
+# ETLReport-cobol-DB2
 
 El proyecto ETLReport-cobol-DB2 tiene como finalidad implementar un flujo ETL
 en COBOL con SQL embebido sobre DB2, partiendo de un fichero secuencial de 
